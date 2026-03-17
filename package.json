@@ -1,0 +1,16 @@
+{
+  "name": "discord-compress",
+  "version": "1.0.0",
+  "description": "Compress videos to fit Discord's 10MB limit",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "ffmpeg-static": "^5.2.0"
+  },
+  "devDependencies": {
+    "caxa": "^3.0.1"
+  }
+}
